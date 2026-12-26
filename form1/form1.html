@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1er formulaire</title>
+    <style type="text/css">
+        body{
+            border: 2px solid black;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 5px;
+        }
+        #buttons{
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+        legend{
+            background-color: yellow;
+            border-radius: 5px;
+        }
+        tr td:first-child{
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+<body>
+    <form action="">
+        <fieldset>
+            <legend>Client :</legend>
+            <table>
+                <tr>
+                    <td><label for="C"> Civilite </label></td>
+                    <td>
+                        <input type="radio" id="Mis">
+                        <label for="Mis">Mademoiselle</label>
+                        <input type="radio" id="Mss">
+                        <label for="Mss">Madame</label>
+                        <input type="radio" id="Mr" checked>
+                        <label for="Mr">Monsieur</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="name">Nom/Prenom</label></td>
+                    <td><input type="text" id="name"></td>
+                </tr>
+                <tr>
+                    <td><label for="adress">Address</label></td>
+                    <td>
+                        <textarea name="" id="adress"
+                        rows="3" cols="35"
+                        placeholder="Rue No Boite postale"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="post">No postal/</label></td>
+                    <td><input type="number"></td>
+                </tr>
+                <tr>
+                    <td><label for="loc">localite</label></td>
+                    <td><input type="text" placeholder="laussanne"></td>
+                </tr>
+                <tr>
+                    <td><label for="pay">Pays</label></td>
+                    <td>
+                        <select name="" id="pay">
+                            <option value="">Maroc</option>
+                            <option value="">USA</option>
+                            <option value="">France</option>
+                            <option value="">Germany</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="plat">Plateforme(s)</label></td>
+                    <td>
+                        <input type="checkbox" id="Wind" checked>
+                        <label for="wind">Windows</label>
+                        <input type="checkbox" id="mac" checked>
+                        <label for="mac">Macintoch</label>
+                        <input type="checkbox" id="unix">
+                        <label for="unix">Unix</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="app">Application</label></td>
+                    <td></td>
+                </tr>
+            </table>
+        </fieldset>
+        <div id="buttons">
+        <button>Soumettre formulaire</button>
+        <button>Effacer</button>
+        </div>
+    </form>
+</body>
+</html>
